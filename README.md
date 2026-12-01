@@ -5,6 +5,7 @@
 从一次文件读写入手，学习 DeepSeek 的 Fire-Flyer File System（3FS）。文档用 Markdown 编写，经 Zensical 生成导航、目录和全文搜索。课程引用固定在上游提交 [`2dcbff5`](https://github.com/deepseek-ai/3FS/tree/2dcbff518ea53be75c9702d2736134c021f9643d)。
 
 - [十二个核心知识点](https://kimmozag.github.io/3FS-Reading/concepts/)
+- [15 个互动模块](https://kimmozag.github.io/3FS-Reading/playground/)，从路径查找和 I/O 队列练到链路恢复与性能诊断
 - [跨块与条带、CRAQ、故障切换实验](https://kimmozag.github.io/3FS-Reading/labs/)
 - [六题章节测验](https://kimmozag.github.io/3FS-Reading/quiz/)
 
@@ -23,6 +24,7 @@
 | --- | --- |
 | `zensical.toml` | 发布地址、导航、主题和静态资源配置 |
 | `docs/guide/` | 六章课程和源码导读 |
+| `docs/playground/` | 互动实验台与三条练习路线 |
 | `docs/labs/`、`docs/quiz.md` | 实验与自测的说明和控件 |
 | `docs/assets/` | 实验、测验、进度保存和旧链接跳转的样式与脚本 |
 | `.github/workflows/deploy-pages.yml` | 构建、校验和发布 |

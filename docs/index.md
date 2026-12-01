@@ -13,7 +13,7 @@ hide:
 从文件名和字节偏移追到 SSD 副本，动手拆分请求、推进提交，再去源码核对每一步。
 
 [开始学习](guide/intro.md){ #start-learning .md-button .md-button--primary }
-[打开实验室](labs/index.md){ .md-button }
+[进入互动实验台](playground/index.md){ .md-button }
 
 <p class="reading-progress" data-progress-summary role="status" hidden></p>
 
@@ -46,6 +46,8 @@ pread(fd, buf, 40 * 1024, 500 * 1024);
 | [06 · 动手复盘](guide/review.md) | 怎么拆一次跨块请求，并为真实负载设计测试？ |
 
 读完一章可以标记进度。复习时可以查看[十二个核心知识点](concepts.md)，或做[六题章节测验](quiz.md)。
+
+想先动手，可以从 [15 个互动模块](playground/index.md) 开始，或直接打开[跨块读取、CRAQ 与故障切换实验](labs/index.md)。
 
 ## 参考资料 { #references-title }
 
