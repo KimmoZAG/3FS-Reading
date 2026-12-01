@@ -1,0 +1,5 @@
+/.venv/
+/.cache/
+/.zensical/
+/site/
+__pycache__/

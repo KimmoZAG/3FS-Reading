@@ -1,0 +1,61 @@
+[project]
+site_name = "3FS Reading"
+site_description = "DeepSeek 3FS 中文学习手册，包含源码导读、交互实验与测验。"
+site_url = "https://kimmozag.github.io/3FS-Reading/"
+repo_url = "https://github.com/KimmoZAG/3FS-Reading"
+repo_name = "KimmoZAG/3FS-Reading"
+edit_uri = "edit/main/docs/"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["assets/reading.css"]
+extra_javascript = ["assets/reading.js"]
+nav = [
+  { "学习首页" = "index.md" },
+  { "学习路线" = [
+    { "01 · 认识 3FS" = "guide/intro.md" },
+    { "02 · 系统架构" = "guide/architecture.md" },
+    { "03 · 文件与数据布局" = "guide/layout.md" },
+    { "04 · 读写与 CRAQ" = "guide/craq.md" },
+    { "05 · 从源码读起" = "guide/source.md" },
+    { "06 · 动手复盘" = "guide/review.md" },
+  ] },
+  { "知识索引" = "concepts.md" },
+  { "交互实验室" = [
+    "labs/index.md",
+    "labs/layout.md",
+    "labs/craq.md",
+    "labs/failover.md",
+  ] },
+  { "章节测验" = "quiz.md" },
+]
+
+[project.theme]
+variant = "modern"
+language = "zh"
+font = false
+logo = "assets/mark.png"
+favicon = "assets/mark.png"
+features = [
+  "navigation.sections",
+  "navigation.indexes",
+  "navigation.footer",
+  "navigation.top",
+  "toc.follow",
+  "search.highlight",
+  "content.code.copy",
+  "content.action.edit",
+]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "teal"
+accent = "green"
+toggle.icon = "lucide/sun"
+toggle.name = "切换到深色模式"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "teal"
+accent = "light green"
+toggle.icon = "lucide/moon"
+toggle.name = "切换到浅色模式"
